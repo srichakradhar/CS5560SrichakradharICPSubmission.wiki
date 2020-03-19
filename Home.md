@@ -8,4 +8,4 @@ SBT is the Scala Build Tool. It is available from the Maven repository page: [ht
 * [ICPSubmission4](https://github.com/srichakradhar/CS5560SrichakradharICPSubmission/wiki/ICPSubmission4)
 * [ICPSubmission5](https://github.com/srichakradhar/CS5560SrichakradharICPSubmission/wiki/ICPSubmission5)
 * [ICPSubmission6](https://github.com/srichakradhar/CS5560SrichakradharICPSubmission/wiki/ICPSubmission6)
-
+* [ICPSubmission7](https://github.com/srichakradhar/CS5560SrichakradharICPSubmission/wiki/ICPSubmission7)
