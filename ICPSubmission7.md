@@ -1,3 +1,32 @@
+1. Create your own ontology using Protégé tool and:
+
+a. Report the entities
+* Margherita
+* Hot_and_spicy
+* Seafood
+* Vegetarian
+* Cheesey
+* Tomato_topping
+* Mozarella_topping
+* Spicy_beef_toping
+* Pepperoni_topping
+* Thick_crust
+* Thin_crust
+
+b. Report the predicates
+* has_topping (Pizza, Pizza_topping)
+* has_base (Pizza, Pizza_base)
+* has_spiciness (Pizza_topping, Value)
+
+c. Report the triplets
+* Margherita_pizza -> has_topping -> Tomato_topping
+* Seafood_pizza -> has_base -> Thin_crust
+* Mozarella_topping-> has_spiciness -> Hot_value
+* Hot_and_spicy_pizza -> has_spiciness -> Hot_value
+* Cheesey_pizza -> has_base -> Thick_crust
+
+2. Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)
+
 # Pizza Ontology
 ![Pizza Ontology](https://user-images.githubusercontent.com/1732922/77036770-40af8400-6986-11ea-9310-59586fc0a97c.png)
 
