@@ -33,6 +33,9 @@
 
 ![Individuals](https://user-images.githubusercontent.com/1732922/77037804-27a3d480-6980-11ea-9cfe-2f2feeadf8e9.png)
 
-Individuals
+## Individuals
 * six_inch
 * 12_inch
+
+## SPARQL Query
+![SPARQL Query](https://user-images.githubusercontent.com/1732922/77037869-53bf5580-6980-11ea-9721-b5cdfe1d18c3.png)
